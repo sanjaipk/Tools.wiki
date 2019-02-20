@@ -1,11 +1,17 @@
 # Home
-## Technology
-### Proposed
+
+***
+
+### **Technology**
+_Proposed_
 1. [JSONLD2SQL](https://github.com/sanjaipk/Tools/wiki/JSONLD2SQL)
-### Work In Progress
-### Completed
-## Products
-### Proposed
+_Work In Progress_
+_Completed_
+
+***
+
+### **Products**
+_Proposed_
 1. WordMapper
-### Work In Progress
-### Completed
+_Work In Progress_
+_Completed_
