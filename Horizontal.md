@@ -1,0 +1,1 @@
+Only tech projects
